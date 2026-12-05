@@ -5,3 +5,4 @@ artifacts/
 wandb/
 .pytest_cache/
 *.egg-info/
+data/processed/
