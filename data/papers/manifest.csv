@@ -3,3 +3,7 @@ paper_01,Robust transcriptome-wide discovery of RNA-binding protein binding site
 paper_02,A large-scale binding and functional map of human RNA-binding proteins,https://pubmed.ncbi.nlm.nih.gov/32728246/,unknown
 paper_03,CLIP and complementary methods,https://www.researchgate.net/publication/349814296_CLIP_and_complementary_methods,unknown
 paper_04,The Relationship Between Precision-Recall and ROC Curves,https://dl.acm.org/doi/10.1145/1143844.1143874,unknown
+paper_05,The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets.,https://pubmed.ncbi.nlm.nih.gov/25738806/,unknown
+paper_06,Accurate structure prediction of biomolecular interactions with AlphaFold 3.,https://pubmed.ncbi.nlm.nih.gov/38718835/,unknown
+paper_07,Coming of age: ten years of next-generation sequencing technologies,https://pmc.ncbi.nlm.nih.gov/articles/PMC10373632/,unknown
+paper_08,Predicting RNA-protein interactions using only sequence information,https://pmc.ncbi.nlm.nih.gov/articles/PMC3322362/,unknown
