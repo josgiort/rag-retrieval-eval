@@ -1,0 +1,10 @@
+method,metric,mean,ci_low,ci_high
+bm25,recall@5,0.7259,0.675,0.7743
+bm25,precision@5,0.1573,0.146,0.1693
+bm25,mrr,0.6347,0.5844,0.684
+semantic,recall@5,0.764,0.7157,0.8105
+semantic,precision@5,0.1693,0.1567,0.1827
+semantic,mrr,0.6725,0.6243,0.7196
+hybrid_rrf,recall@5,0.7618,0.7133,0.8087
+hybrid_rrf,precision@5,0.1673,0.1553,0.1793
+hybrid_rrf,mrr,0.6835,0.6351,0.7313
