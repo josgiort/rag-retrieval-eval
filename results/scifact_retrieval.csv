@@ -1,0 +1,4 @@
+method,recall@5,precision@5,mrr,n_queries,latency_p50_ms,latency_p95_ms
+bm25,0.7259,0.1573,0.6347,300,14.7271,28.7573
+semantic,0.764,0.1693,0.6725,300,46.8392,205.0466
+hybrid_rrf,0.7618,0.1673,0.6835,300,73.8814,249.084
