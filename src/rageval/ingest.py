@@ -1,5 +1,6 @@
 from __future__ import annotations
 import re
+import unicodedata
 from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
@@ -35,6 +36,7 @@ def _drop_repeated_lines(pages: list[str], min_frac: float = 0.4) -> list[str]:
 def clean_text(pages: list[str]) -> str:
     pages = _drop_repeated_lines(pages)
     text = "\n".join(pages)
+    text = unicodedata.normalize("NFKC", text)
     text = re.sub(r"(\w)-\n(\w)", r"\1\2", text)  # join words hyphenated at line breaks
     text = re.sub(r"\s+", " ", text)
     return text.strip()
