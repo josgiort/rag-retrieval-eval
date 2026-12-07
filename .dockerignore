@@ -1,0 +1,9 @@
+.venv/
+.git/
+.env
+data/
+artifacts/
+wandb/
+results/
+**/__pycache__/
+.pytest_cache/
