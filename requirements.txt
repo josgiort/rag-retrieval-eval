@@ -3,3 +3,12 @@ rank-bm25
 numpy
 pandas
 pytest
+google-genai
+python-dotenv
+pymupdf
+fastapi
+uvicorn
+httpx
+sentence-transformers
+faiss-cpu
+wandb
