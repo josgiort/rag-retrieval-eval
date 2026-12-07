@@ -7,3 +7,4 @@ wandb/
 *.egg-info/
 data/processed/
 data/papers/*.pdf
+.env
